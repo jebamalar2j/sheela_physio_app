@@ -3,6 +3,7 @@ import pandas as pd
 from sqlalchemy import create_engine
 from datetime import datetime
 
+st.image("images/logo.png", width=180)
 st.set_page_config(
     page_title="Sheela Physiocare",
     layout="centered"
