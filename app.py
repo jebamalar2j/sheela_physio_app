@@ -6,6 +6,7 @@ from datetime import datetime
 st.image("images/logo.png", width=180)
 st.set_page_config(
     page_title="Sheela Physiocare",
+    page_icon=r"C:\Users\Jebamalar J\OneDrive\Documents\sheela_physio_app\logo_white.png",
     layout="centered"
 )
 
